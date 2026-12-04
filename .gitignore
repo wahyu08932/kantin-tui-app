@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Database lokal hasil runtime (di-generate otomatis dari sql/schema.sql & sql/seed.sql)
+kantin.db
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
