@@ -82,10 +82,10 @@ Basis data terdiri dari **3 tabel yang saling berelasi** (lihat definisi lengkap
 
 | Anggota | Nama & NIM | Branch GitHub | File Tanggung Jawab | Ringkasan Tugas |
 | --- | --- | --- | --- | --- |
-| **Anggota 1** | `[I gede wahyu widaitmika]` (`[2601010031]`) | `feat/database` | `sql/schema.sql`, `sql/seed.sql`, `sql/queries.sql`, `database.py` | Perancangan 3 tabel berelasi + constraint, data sampel minimal 10 baris/tabel, query JOIN & GROUP BY, serta modul koneksi SQLite & helper parameterized query. |
+| **Anggota 1** | `[I Gede Wahyu Widaitmika]` (`[2601010031]`) | `feat/database` | `sql/schema.sql`, `sql/seed.sql`, `sql/queries.sql`, `database.py` | Perancangan 3 tabel berelasi + constraint, data sampel minimal 10 baris/tabel, query JOIN & GROUP BY, serta modul koneksi SQLite & helper parameterized query. |
 | **Anggota 2** | `[I Kadek Oka Artana]` (`[2601010047]`) | `feat/crud-master` | `crud_kategori.py`, `crud_produk.py` | Implementasi CRUD lengkap tabel `kategori` dan `produk`, validasi input, penanganan error constraint, serta tampilan tabel Rich. |
-| **Anggota 3** | `[Isi Nama Anggota 3]` (`[NIM]`) | `feat/transaksi` | `transaksi.py` | Implementasi pencatatan transaksi penjualan, validasi & pemotongan/pengembalian stok otomatis, serta riwayat transaksi menggunakan JOIN 3 tabel. |
-| **Anggota 4** | `[Isi Nama Anggota 4]` (`[NIM]`) | `feat/laporan-ui` | `laporan.py`, `main.py`, `README.md`, `requirements.txt` | Implementasi 3 fitur laporan analitik (JOIN + agregasi GROUP BY), dashboard ringkasan & menu utama perulangan TUI, serta penyusunan dokumentasi `README.md`. |
+| **Anggota 3** | `[Wahyu Rizky Widya Perdana]` (`[2601010026]`) | `feat/transaksi` | `transaksi.py` | Implementasi pencatatan transaksi penjualan, validasi & pemotongan/pengembalian stok otomatis, serta riwayat transaksi menggunakan JOIN 3 tabel. |
+| **Anggota 4** | `[Putu Suryanata Pramudya Madana]` (`[2601010052]`) | `feat/laporan-ui` | `laporan.py`, `main.py`, `README.md`, `requirements.txt` | Implementasi 3 fitur laporan analitik (JOIN + agregasi GROUP BY), dashboard ringkasan & menu utama perulangan TUI, serta penyusunan dokumentasi `README.md`. |
 
 ---
 
